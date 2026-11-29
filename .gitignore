@@ -34,3 +34,5 @@ build/
 
 ./postgres_data
 
+K8s/springapp-config.yaml
+
